@@ -4,6 +4,8 @@ from discord import app_commands
 from discord.ext import commands
 from dotenv import load_dotenv
 
+load_dotenv()  # carrega as variáveis do .env
+
 from config import TOKEN, GUILD_ID, CATEGORY_ID, STAFF_ROLE_ID
 
 
