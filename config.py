@@ -1,6 +1,6 @@
 import os
 
-TOKEN = os.environ.get("TOKEN")  # Vai ler o token das variáveis de ambiente do Railway
-GUILD_ID = 1343027333967118376
-CATEGORY_ID = 1453934024555892857
-STAFF_ROLE_ID = 1343027603094900767
+TOKEN = os.getenv("DISCORD_TOKEN")
+GUILD_ID = int(os.getenv("GUILD_ID"))
+CATEGORY_ID = int(os.getenv("CATEGORY_ID"))
+STAFF_ROLE_ID = int(os.getenv("STAFF_ROLE_ID"))
